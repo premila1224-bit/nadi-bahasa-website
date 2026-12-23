@@ -1,0 +1,6 @@
+{
+  "name": "Nadi Bahasa",
+  "description": "Menelusuri akar, menyemai warisan, menghidupkan bahasa. Portal interaktif warisan budaya Melayu STPM Bahasa Melayu Penggal 1 oleh Premila A/P Murugan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
